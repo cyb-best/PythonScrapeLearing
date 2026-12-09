@@ -1,0 +1,35 @@
+标题
+<div class="property-content-title" data-v-5369c928=""><!---->
+<h3 title="卧室全朝南 动静分离 小户型 装修交付 滨杭滨纷城 无中介费随时看"
+class="property-content-title-name" style="max-width:547px;"
+ data-v-5369c928="">卧室全朝南 动静分离 小户型 装修交付 滨杭滨纷城 无中介费随时看</h3>
+ div>
+户型结构
+<p class="property-content-info-text property-content-info-attribute" data-v-5369c928="">
+<span data-v-5369c928="">3</span>
+<span data-v-5369c928="">室</span>
+<span data-v-5369c928="">2</span>
+ <span data-v-5369c928="">厅</span>
+ <span data-v-5369c928="">2</span>
+  <span data-v-5369c928="">卫</span>
+  </p>
+面积
+<p class="property-content-info-text" data-v-5369c928="">
+89㎡
+</p>
+朝向
+<p class="property-content-info-text" data-v-5369c928="">南</p>
+楼层
+<p class="property-content-info-text" data-v-5369c928="">
+中层(共47层)
+</p>
+建造年份
+<p class="property-content-info-text" data-v-5369c928="">
+2017年建造
+</p>
+小区
+<p class="property-content-info-comm-name" data-v-5369c928="">绿地旭辉城</p>
+地址
+<p class="property-content-info-comm-address" data-v-5369c928="">
+<span data-v-5369c928="">滨江</span><span data-v-5369c928="">区政府</span>
+<span data-v-5369c928="">扬帆路,近滨盛路</span></p>
