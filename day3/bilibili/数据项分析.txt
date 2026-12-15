@@ -1,0 +1,21 @@
+代表作数据获取API
+请求url：https://api.bilibili.com/x/space/masterpiece?vmid=523995133&web_location=333.1387&x-bili-locale-json=%7B%22c_locale%22:%7B%22language%22:%22zh%22,%22script%22:%22Hans%22%7D,%22always_translate%22:false%7D&x-bili-device-req-json=%7B%22platform%22:%22web%22,%22device%22:%22pc%22,%22spmid%22:%22333.1387%22,%22mobi_app%22:%22web_cn%22%7D
+代表作标题
+title
+包含视频数（该代表作下分 P 或条目的数量）
+"videos": 37
+视频总时长（将所有条目的时长相加后格式化为 H小时M分S秒）
+duration
+发布日期（将接口中的时间戳/日期字段格式化为 YYYY-MM-DD HH:MM:SS）
+"pubdate": 1738401600,
+观看次数
+"view": 9255916,
+弹幕条数
+"danmaku": 16171
+点赞数
+"like": 115095
+分享次数
+"share": 45908,
+收藏数
+"favorite": 227636
+
